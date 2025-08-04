@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce</title>
+    <!-- AOS CSS -->
+<link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+<!-- Swiper CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css" />
+
+<!-- Your CSS -->
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    
+  <!-- HEADER -->
+<header class="header">
+  <div class="navbar container">
+    <div class="logo">Shop<span>Logo</span></div>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#">Home</a>
+      <a href="#">Shop</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </nav>
+
+    <div class="nav-search">
+      <input type="text" placeholder="Search products..." />
+    </div>
+
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <input type="text" placeholder="Search..." />
+    <a href="#">Home</a>
+    <a href="#">Shop</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </div>
+</header>
+
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+
+        <!-- Slide 1 -->
+        <div class="swiper-slide">
+          <div class="hero-content container">
+            <div class="hero-text" data-aos="fade-right">
+              <h1>Discover Stylish Wear</h1>
+              <p>Get the latest fashion trends at unbeatable prices.</p>
+              <button>Shop Now</button>
+            </div>
+            <div class="hero-image" data-aos="fade-left">
+              <img src="assests/clothes1.jpg" alt="Product 1">
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="swiper-slide">
+          <div class="hero-content container">
+            <div class="hero-text" data-aos="fade-right">
+              <h1>Upgrade Your Style</h1>
+              <p>Premium clothing designed for comfort and confidence.</p>
+              <button>Explore Collection</button>
+            </div>
+            <div class="hero-image" data-aos="fade-left">
+              <img src="assests/clothes2.png" alt="Product 2">
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Swiper Controls -->
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+    </div>
+  </section>
+
+  <!-- CATEGORY SECTION -->
+<section class="category-section container" data-aos="fade-up">
+  <h2 class="section-title">Shop by Category</h2>
+  <div class="swiper categorySwiper">
+    <div class="swiper-wrapper">
+
+      <!-- Category Card 1 -->
+      <div class="swiper-slide category-card">
+        <img src="assests/men.webp" alt="Men">
+        <h3>Men</h3>
+      </div>
+
+      <!-- Category Card 2 -->
+      <div class="swiper-slide category-card">
+        <img src="assests/women.jpg" alt="Women">
+        <h3>Women</h3>
+      </div>
+
+      <!-- Category Card 3 -->
+      <div class="swiper-slide category-card">
+        <img src="assests/kids.jpg" alt="Kids">
+        <h3>Kids</h3>
+      </div>
+
+      <!-- Category Card 4 -->
+      <div class="swiper-slide category-card">
+        <img src="assests/shoe.jpg" alt="Shoes">
+        <h3>Shoes</h3>
+      </div>
+
+      <!-- Category Card 5 -->
+      <div class="swiper-slide category-card">
+        <img src="assests/Accessories-for-a-Trendy-Wardrobe.webp" alt="Accessories">
+        <h3>Accessories</h3>
+      </div>
+
+    </div>
+
+    <!-- Swiper Controls -->
+    <div class="swiper-button-next category-next"></div>
+    <div class="swiper-button-prev category-prev"></div>
+  </div>
+</section>
+
+<!-- BEST SELLING PRODUCTS -->
+<section class="best-selling-section container" data-aos="fade-up">
+  <h2 class="section-title">Best Selling Products</h2>
+  <div class="swiper productSwiper">
+    <div class="swiper-wrapper">
+
+      <!-- Product Card -->
+      <div class="swiper-slide product-card">
+        <img src="assests/shoe.jpg" alt="Product 1">
+        <h3>Classic Sneakers</h3>
+        <p class="price">$59.99</p>
+        <div class="rating">
+          ★★★★☆
+        </div>
+        <div class="quantity-control">
+          <button class="qty-btn minus">−</button>
+          <input type="number" value="1" min="1">
+          <button class="qty-btn plus">+</button>
+        </div>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+
+      <!-- Repeat with more products -->
+      <div class="swiper-slide product-card">
+        <img src="assests/shirt.jpg" alt="Product 2">
+        <h3>Sport T-Shirt</h3>
+        <p class="price">$24.99</p>
+        <div class="rating">
+          ★★★★☆
+        </div>
+        <div class="quantity-control">
+          <button class="qty-btn minus">−</button>
+          <input type="number" value="1" min="1">
+          <button class="qty-btn plus">+</button>
+        </div>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+      <div class="swiper-slide product-card">
+        <img src="assests/cap.jpg" alt="Product 2">
+        <h3>Sport Cap</h3>
+        <p class="price">$20.99</p>
+        <div class="rating">
+          ★★★★☆
+        </div>
+        <div class="quantity-control">
+          <button class="qty-btn minus">−</button>
+          <input type="number" value="1" min="1">
+          <button class="qty-btn plus">+</button>
+        </div>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+
+      <!-- Add more product cards here -->
+      
+    </div>
+
+    <!-- Swiper Controls -->
+    <div class="swiper-button-next product-next"></div>
+    <div class="swiper-button-prev product-prev"></div>
+  </div>
+</section>
+
+<!-- OFFER SECTION -->
+<section class="offer-section" data-aos="fade-up">
+  <div class="container">
+    <div class="offer-header">
+      <div>
+        <h2>Limited Time Offers</h2>
+        <p>Grab these deals before they expire</p>
+      </div>
+      <div class="countdown" id="countdown">
+        <div><span id="days">00</span><small>Days</small></div>
+        <div><span id="hours">00</span><small>Hours</small></div>
+        <div><span id="minutes">00</span><small>Minutes</small></div>
+        <div><span id="seconds">00</span><small>Seconds</small></div>
+      </div>
+    </div>
+
+    <div class="offers-grid">
+      <!-- Offer Card 1 -->
+      <div class="offer-card" data-aos="zoom-in" data-aos-delay="100">
+        <div class="badge">30% OFF</div>
+        <img src="images/offer1.png" alt="Offer 1">
+        <div class="info">
+          <h3>Premium Jacket</h3>
+          <p class="price"><span class="old">$120</span> <span class="new">$84</span></p>
+          <button class="shop-btn">Shop Now</button>
+        </div>
+      </div>
+      <!-- Offer Card 2 -->
+      <div class="offer-card" data-aos="zoom-in" data-aos-delay="200">
+        <div class="badge">Buy 1 Get 1</div>
+        <img src="images/offer2.png" alt="Offer 2">
+        <div class="info">
+          <h3>Summer Tee</h3>
+          <p class="price"><span class="new">$29.99</span></p>
+          <button class="shop-btn">Shop Now</button>
+        </div>
+      </div>
+      <!-- Offer Card 3 -->
+      <div class="offer-card" data-aos="zoom-in" data-aos-delay="300">
+        <div class="badge">20% OFF</div>
+        <img src="images/offer3.png" alt="Offer 3">
+        <div class="info">
+          <h3>Wireless Earbuds</h3>
+          <p class="price"><span class="old">$99</span> <span class="new">$79</span></p>
+          <button class="shop-btn">Shop Now</button>
+        </div>
+      </div>
+      <!-- Offer Card 4 -->
+      <div class="offer-card" data-aos="zoom-in" data-aos-delay="400">
+        <div class="badge">Free Shipping</div>
+        <img src="images/offer4.png" alt="Offer 4">
+        <div class="info">
+          <h3>Stylish Backpack</h3>
+          <p class="price"><span class="new">$49.99</span></p>
+          <button class="shop-btn">Shop Now</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer" data-aos="fade-up">
+  <div class="container footer-grid">
+    <div class="footer-col">
+      <div class="footer-logo">Shop<span>Logo</span></div>
+      <p>Modern e-commerce experience with curated products and seamless checkout.</p>
+      <div class="socials">
+        <a aria-label="Facebook" href="#"><span class="icon">f</span></a>
+        <a aria-label="Twitter" href="#"><span class="icon">t</span></a>
+        <a aria-label="Instagram" href="#"><span class="icon">i</span></a>
+        <a aria-label="LinkedIn" href="#"><span class="icon">in</span></a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Shop</h4>
+      <a href="#">All Products</a>
+      <a href="#">Best Sellers</a>
+      <a href="#">New Arrivals</a>
+      <a href="#">Offers</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Company</h4>
+      <a href="#">About Us</a>
+      <a href="#">Careers</a>
+      <a href="#">Press</a>
+      <a href="#">Blog</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Support</h4>
+      <a href="#">Help Center</a>
+      <a href="#">Returns</a>
+      <a href="#">Shipping</a>
+      <a href="#">Track Order</a>
+    </div>
+
+    <div class="footer-col newsletter">
+      <h4>Newsletter</h4>
+      <p>Subscribe for updates & exclusive offers</p>
+      <div class="subscribe-form">
+        <input type="email" placeholder="Your email address" />
+        <button>Subscribe</button>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 ShopLogo. All rights reserved.</p>
+    <div class="back-to-top" id="backToTop">↑ Top</div>
+  </div>
+</footer>
+
+<!-- CHATBOT -->
+<div class="chatbot-container" id="chatbot">
+  <div class="chat-header">
+    <h4>AI Assistant</h4>
+    <button id="closeChat">×</button>
+  </div>
+  <div class="chat-body" id="chatBody">
+    <div class="bot-message">Hi! How can I help you today?</div>
+  </div>
+  <div class="chat-footer">
+    <input type="text" id="userInput" placeholder="Type your message..." autocomplete="off" />
+    <button id="sendBtn">➤</button>
+  </div>
+</div>
+
+<!-- Floating Button -->
+<button class="chat-toggle-btn" id="chatToggle">💬</button>
+
+
+
+
+
+
+    <!-- AOS & Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+
+<!-- Your JS -->
+<script src="script.js"></script>
+
+<script>
+  AOS.init();
+</script>
+
+</body>
+</html>
